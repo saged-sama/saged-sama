@@ -43,9 +43,7 @@ I’m a bit of a multipassionate developer—I love diving into new topics depen
 <h4 style="margin-bottom: 4px;">Latest Posts</h4>
 
 <!-- portfolio:posts -->
-- [বঙ্গদেশের সর্পসমূহের সংক্ষিপ্ত পরিচিতি](https://saged-sama.github.io/blog/brief-introduction-to-bangladeshi-snakes/) · Oct 2026
-
-[All posts →](https://saged-sama.github.io/blog/)
+_No posts yet._
 <!-- /portfolio:posts -->
 
 More about me on my website:
