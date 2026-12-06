@@ -33,11 +33,11 @@ I’m a bit of a multipassionate developer—I love diving into new topics depen
 <h4 style="margin-bottom: 4px;">Featured Projects</h4>
 
 <!-- portfolio:projects -->
-- [**LessonQ**](https://saged-sama.github.io/projects/lessonq/): LessonQ is an LMS SaaS platform brought by our own startup Wemate. The SaaS platform aims to ease the educators' endeavor to build their own website to build an online presence of their educational organization
-- [**Wemate CRM**](https://saged-sama.github.io/projects/wemate-crm/): A CRM SaaS that we primarily built for our own use. Since then it has evolved into a full fledged CRM SaaS that we are currently aiming to start selling
-- [**English360**](https://saged-sama.github.io/projects/english360/): LMS for One of the Best Bangladeshi English Learning Platforms by Rudra. Features one of the most sophisticated and cheapest online exercise arenas for students available in Bangladesh.
+- [**LessonQ**](https://mhsajid.com/projects/lessonq/): LessonQ is an LMS SaaS platform brought by our own startup Wemate. The SaaS platform aims to ease the educators' endeavor to build their own website to build an online presence of their educational organization
+- [**Wemate CRM**](https://mhsajid.com/projects/wemate-crm/): A CRM SaaS that we primarily built for our own use. Since then it has evolved into a full fledged CRM SaaS that we are currently aiming to start selling
+- [**English360**](https://mhsajid.com/projects/english360/): LMS for One of the Best Bangladeshi English Learning Platforms by Rudra. Features one of the most sophisticated and cheapest online exercise arenas for students available in Bangladesh.
 
-[All projects →](https://saged-sama.github.io/projects/)
+[All projects →](https://mhsajid.com/projects/)
 <!-- /portfolio:projects -->
 
 <h4 style="margin-bottom: 4px;">Latest Posts</h4>
@@ -48,7 +48,7 @@ _No posts yet._
 
 More about me on my website:
 <!-- portfolio:site -->
-[saged-sama.github.io](https://saged-sama.github.io)
+[mhsajid.com](https://mhsajid.com)
 <!-- /portfolio:site -->
 
 <!-- <h3 style="margin-bottom: 4px;">GitHub Stats</h3>
