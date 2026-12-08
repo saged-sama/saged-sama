@@ -3,7 +3,7 @@
 <!-- portfolio:intro -->
 <h3 style="margin-bottom: 4px;">A curious explorer of science, nature, and the world around me</h3>
 
-📍 Dhaka, Bangladesh · 🌐 **[mhsajid.com](https://mhsajid.com)** · 📄 [Résumé](https://mhsajid.com/media/2n0idrrrql01axj.pdf)
+📍 Dhaka, Bangladesh · 🌐 **[mhsajid.com](https://mhsajid.com)** · 📄 [Résumé](https://mhsajid.com/media/8vg5uxiv2a637pn.pdf)
 <!-- /portfolio:intro -->
 
 I’m a bit of a multipassionate developer—I love diving into new topics depending on my mood and solving complex problems. 
