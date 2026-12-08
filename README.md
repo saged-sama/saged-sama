@@ -1,6 +1,10 @@
 <h1 style="border-bottom: none;"> Konnichiwa, I'm Sajid 👋 </h1>
 
-<h3 style="margin-bottom: 4px;">A Full-Stack Developer from Bangladesh 🇧🇩</h3>
+<!-- portfolio:intro -->
+<h3 style="margin-bottom: 4px;">A curious explorer of science, nature, and the world around me</h3>
+
+📍 Dhaka, Bangladesh · 🌐 **[mhsajid.com](https://mhsajid.com)** · 📄 [Résumé](https://mhsajid.com/media/2n0idrrrql01axj.pdf)
+<!-- /portfolio:intro -->
 
 I’m a bit of a multipassionate developer—I love diving into new topics depending on my mood and solving complex problems. 
 
@@ -9,7 +13,7 @@ I’m a bit of a multipassionate developer—I love diving into new topics depen
 
   - I’m currently learning **ML Basics and AI Development**
   - Ask me about **Math, Problem Solving, Machine Learning, and Web Development**
-  - How to reach me: **[alif.sajid0906@gmail.com](alif.sajid0906@gmail.com)**
+  - How to reach me: **[alif.sajid0906@gmail.com](mailto:alif.sajid0906@gmail.com)**
   - Fun fact: **I suck at Chess**
 
 
